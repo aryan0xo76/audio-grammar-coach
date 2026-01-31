@@ -1,0 +1,10 @@
+streamlit
+openai-whisper
+transformers
+torch
+redlines
+sentencepiece
+audio-recorder-streamlit
+gTTS
+language-tool-python
+protobuf
